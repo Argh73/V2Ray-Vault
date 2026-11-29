@@ -1,14 +1,12 @@
-trojan://vho1yhca-44nv-qagp-4v81-2ttvi23e21nq@127.0.0.1:1080?security=tls&type=tcp#🕒 LAST UPDATE: 2026/11/29 | 16:15
-trojan://d1un6t8y-bedr-14og-268l-9x4yrcq9a0gs@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
-trojan://me37rfxs-w5jc-195g-gmx0-ngpdzun6nlgp@127.0.0.1:4080?security=tls&type=tcp#「 GitHub Argh94 ☕ 」
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.70.132.223:443#3.70.132.223:443
+trojan://553ny4qz-pxsl-wh8v-qe2g-kjj22i2x634m@127.0.0.1:1080?security=tls&type=tcp#🕒 LAST UPDATE: 2026/11/30 | 01:50
+trojan://vqn9frvf-5sv6-tqrv-3vrr-dnu0dvwy2q1k@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
+trojan://44n3406b-ey8g-1k6k-k0ys-n1i8js8hhohm@127.0.0.1:4080?security=tls&type=tcp#「 GitHub Argh94 ☕ 」
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.192.105.157:443#18.192.105.157:443
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.192.105.157:443#18.192.105.157:443
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.127.215.115:443#3.127.215.115:443
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTY4ZTMyZi04MDE1LTRmMzctOTA4Mi03MGU4YjBiNTgwNDM@13.212.23.157:8443#13.212.23.157:8443
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.3.53:443#35.177.3.53:443
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.98.232:443#18.170.98.232:443
-trojan://Z-jckziI1rW4yrUMorrv0Q@146.75.59.186:443?sni=cdn.akamai.steamstatic.com&peer=cdn.akamai.steamstatic.com&security=tls#146.75.59.186:443
 trojan://Z-jckziI1rW4yrUMorrv0Q@146.75.59.186:443?sni=cdn.akamai.steamstatic.com&peer=cdn.akamai.steamstatic.com&security=tls#146.75.59.186:443
 vless://6cd3dbe2-5bb8-4115-aad9-d50b238ce841@48.103.230.114:443?type=ws&security=tls&path=/access&sni=api.cdn-mirror.net&fp=firefox#48.103.230.114:443
 vless://364fc00d-9960-4099-ba72-a6665cf40f4c@48.103.230.114:443?type=ws&security=tls&path=/access&sni=api.cdn-mirror.net&fp=firefox#48.103.230.114:443
@@ -24,6 +22,9 @@ vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:1289?type=tcp&se
 vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?type=grpc&security=tls&sni=river-3-317.rtbcdn.ru&fp=edge#85.208.86.68:443
 vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?type=grpc&security=tls&sni=river-4-424.rtbcdn.ru&fp=edge#85.208.86.68:443
 vless://2729e79d-1638-403d-b55c-83c2182a7ea0@signup.spacecdn.ir:56066?type=ws&security=tls&path=/signup&sni=login.zanjanphone.ir&fp=chrome#signup.spacecdn.ir:56066
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?type=grpc&security=tls&sni=river-3-317.rtbcdn.ru&fp=edge#85.208.86.68:443
+vless://29187105-4fb1-4586-b3d0-a136859afcc9@gold3.ertebatgoostar.ir:8443?type=tcp&security=tls&sni=gold3.ertebatgoostar.ir&fp=chrome&flow=xtls-rprx-vision#gold3.ertebatgoostar.ir:8443
+vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:1289?type=tcp&security=none#alsu.deev-guard.ir:1289
 vless://b0fd9db4-24b8-45d0-88e1-c709c97646e6@144.31.75.168:443?type=tcp&security=reality&sni=www.fortum.com&fp=edge&pbk=_OxeyvQDpHcak4ou_pmWb5GmhWcG1j7A8LOIqYXghxg&sid=2177a83232995047#144.31.75.168:443
 vless://9a9f167d-b461-466f-be50-f0ffd598a6f8@de.ggssstreaming.ru:443?type=xhttp&security=reality&path=/ee445bf63ce1/9a8d6ac6&sni=de.ggssstreaming.ru&fp=firefox&pbk=n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI&sid=f49f0d53a52920da#de.ggssstreaming.ru:443
 vless://9a9f167d-b461-466f-be50-f0ffd598a6f8@136.234.179.213:443?type=xhttp&security=reality&path=/ee445bf63ce1/9a8d6ac6&sni=de.ggssstreaming.ru&fp=firefox&pbk=n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI&sid=f49f0d53a52920da#136.234.179.213:443
@@ -41,5 +42,5 @@ vless://b92fa8ab-5a4b-4202-8e2d-af8e8b332193@45.154.96.24:443?type=tcp&security=
 vless://7c89d64c-5e6d-4c25-ba54-97ae754ebb33@rial-ge1.torshikhoone.ir:443?type=tcp&security=reality&sni=tgju.org&fp=chrome&flow=xtls-rprx-vision&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&sid=b1c9c3d3cc3b662b#rial-ge1.torshikhoone.ir:443
 vless://7c89d64c-5e6d-4c25-ba54-97ae754ebb33@rial-ge5.torshikhoone.ir:443?type=tcp&security=reality&sni=tgju.org&fp=chrome&flow=xtls-rprx-vision&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&sid=b1c9c3d3cc3b662b#rial-ge5.torshikhoone.ir:443
 vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?type=tcp&security=reality&sni=latvia-1.shared-download.vip&fp=firefox&flow=xtls-rprx-vision&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&sid=6ba85179e30d4fc2#latvia-1.shared-download.vip:443
-trojan://8gfhqx1d-uhrp-6sta-7qyu-u1l0rnkg3x2u@127.0.0.1:8080?security=tls&type=tcp#For enhanced GitHub access, visit Argh94 now!
-trojan://y2ysnu0g-5q9z-hoho-tohd-46h25202pocn@127.0.0.1:8081?security=tls&type=tcp#</> Collector v5.0
+trojan://qejsfhks-eu7r-dcnz-75jp-k1f5bv011fhc@127.0.0.1:8080?security=tls&type=tcp#For enhanced GitHub access, visit Argh94 now!
+trojan://qqomn9mf-6evu-dv3o-1c8x-hrq2usl1dy4r@127.0.0.1:8081?security=tls&type=tcp#</> Collector v5.0
