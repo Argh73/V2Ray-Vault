@@ -1,16 +1,16 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-11-30 01:50:22
+Timestamp: 2026-11-30 08:17:09
 Total Channels: 117
-Successful Scrapes: 62
+Successful Scrapes: 63
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
-configV2rayNG: 279 configs
+configV2rayNG: 272 configs
 Farah_VPN: 200 configs
 V2rayNG3: 185 configs
-LonUp_M: 179 configs
+LonUp_M: 180 configs
 Outline_Vpn: 166 configs
-orange_vpns: 132 configs
+orange_vpns: 131 configs
 hopev2ray: 111 configs
 V2ray_Alpha: 93 configs
 V2RAYROZ: 87 configs
@@ -42,6 +42,7 @@ freedomofinfor: 17 configs
 ISVvpn: 17 configs
 v2rayvpnchannel: 16 configs
 v2ray_for_free: 14 configs
+proxy_kafee: 13 configs
 PrivateVPNs: 12 configs
 freeland8: 12 configs
 vpnfail_vless: 12 configs
