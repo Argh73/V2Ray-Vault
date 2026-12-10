@@ -1,6 +1,6 @@
-trojan://kqv5k64j-6ws3-o4sv-ebc7-r307ydb1ue9t@127.0.0.1:1080?security=tls&type=tcp#🕒 LAST UPDATE: 2026/12/10 | 02:22
-trojan://y5u42wrx-un5i-2fur-s8c1-pejeu7bmbach@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
-trojan://jokvwlaw-ybcd-qzff-7fnp-98drdyovomjr@127.0.0.1:4080?security=tls&type=tcp#「 GitHub Argh94 ☕ 」
+trojan://lusrwz34-7bjq-shgr-otw0-ii536gulj0fh@127.0.0.1:1080?security=tls&type=tcp#🕒 LAST UPDATE: 2026/12/10 | 15:17
+trojan://r4q2nogs-6i45-8gqi-mv77-knmqwrthv9qs@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
+trojan://u2du95pq-8y5v-81oi-h2s2-n2vq7tw28abb@127.0.0.1:4080?security=tls&type=tcp#「 GitHub Argh94 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#57.129.138.142:8080
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.56.98:443#8.211.56.98:443
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.252.166.204:443#3.252.166.204:443
@@ -36,6 +36,8 @@ vless://1f6c7131-2910-4e5e-9703-e489c4da0031@51.68.34.78:20275?type=ws&security=
 vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?type=tcp&security=tls&sni=api-v1-6b186784.sirius.com.de&fp=edge&flow=xtls-rprx-vision#196.240.125.26:8443
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?type=xhttp&security=tls&path=/BetForward&sni=sos.zompen.ir&fp=chrome#sos.zompen.ir:2087
 vless://eb4732c1-b7c4-4dae-8d6d-ca0237fcc831@63.189.233.45:39011?type=tcp&security=tls&sni=63.189.233.45#63.189.233.45:39011
+vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?type=xhttp&security=tls&path=/&sni=0a6d793d.ferrin.uk&fp=chrome#196.240.4.23:443
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?type=xhttp&security=tls&sni=4c922a45.ferrin.uk&fp=firefox#196.240.4.22:443
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?type=tcp&security=reality&sni=ae1.nfnpx.online&fp=chrome&flow=xtls-rprx-vision&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3#144.31.130.140:443
 vless://93fff543-82f3-4cf2-a7be-e86fee09711d@194.116.236.18:443?type=tcp&security=reality&sni=dl.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=bdyH-J_6-eZzTVT0NDIaGQ1Zkq_WWLXG_0LnZnSRiwU&sid=6901dbd2#194.116.236.18:443
 vless://fe77a8e5-93bc-4465-8352-97c5d0631244@ultrade9.scalenot.com:443?type=tcp&security=reality&sni=storage.yandexcloud.net&fp=firefox&flow=xtls-rprx-vision&pbk=569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs&sid=54861d36#ultrade9.scalenot.com:443
@@ -97,6 +99,9 @@ vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@4263735de24626gem.garluma.ir:3393?t
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?type=tcp&security=reality&sni=de.stream-node6.com&fp=chrome&flow=xtls-rprx-vision&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&sid=98753667b2406829#185.121.179.122:443
 vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@144.31.62.205:443?type=tcp&security=reality&sni=31cge.67resserv67.info&flow=xtls-rprx-vision&pbk=ev-NKBEGGWsoiRwEuzzU-3SV5XsFyjSyDTi4F601MH0&sid=29455a3a790acbd0#144.31.62.205:443
 vless://eba1353a-e926-476d-b92b-5370f85467be@179.253.160.59:8443?type=tcp&security=reality&sni=nl12.zelviroi.org&fp=edge&flow=xtls-rprx-vision&pbk=awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI&sid=bcc28fb511500088#179.253.160.59:8443
+vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.19:443?type=tcp&security=reality&sni=fi-outgress.cdn.msemse.ru&flow=xtls-rprx-vision&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&sid=56cf3d9448b626bf#144.31.150.19:443
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@5.222.1.72:443?type=tcp&security=reality&sni=app66.killershop.shop&flow=xtls-rprx-vision&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&sid=1b2a3f#5.222.1.72:443
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?type=tcp&security=reality&sni=www.bing.com&flow=xtls-rprx-vision&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&sid=be7988e8#de-fra-2.opentun.net:443
 hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?sni=portal-702s5.tokmods.top&insecure=0&obfs=salamander#179.254.186.152:8443
-trojan://l0qwpnik-86s4-x3m4-z9b1-ksz1fluu5ndr@127.0.0.1:8080?security=tls&type=tcp#For enhanced GitHub access, visit Argh94 now!
-trojan://1t6ulwev-78fe-4821-dd9p-x89vvzs2nscz@127.0.0.1:8081?security=tls&type=tcp#</> Collector v5.0
+trojan://rdwldic1-jq9g-cv3z-diur-w4l9y2xee8lm@127.0.0.1:8080?security=tls&type=tcp#For enhanced GitHub access, visit Argh94 now!
+trojan://4etw2sp5-cxfi-p7s2-g20s-2fsqtzsthp0p@127.0.0.1:8081?security=tls&type=tcp#</> Collector v5.0
