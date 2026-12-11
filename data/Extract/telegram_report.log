@@ -1,27 +1,27 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-12-10 15:17:22
+Timestamp: 2026-12-11 08:24:35
 Total Channels: 117
 Successful Scrapes: 62
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
-configV2rayNG: 266 configs
+configV2rayNG: 285 configs
 Farah_VPN: 200 configs
-Outline_Vpn: 185 configs
-LonUp_M: 177 configs
+Outline_Vpn: 184 configs
+proxy_mtm: 184 configs
 V2rayNG3: 176 configs
-orange_vpns: 153 configs
-proxy_mtm: 137 configs
+LonUp_M: 164 configs
+orange_vpns: 157 configs
 hopev2ray: 111 configs
-V2ray_Alpha: 102 configs
-FreakConfig: 95 configs
-oneclickvpnkeys: 84 configs
-v2rayngvpn: 77 configs
+oneclickvpnkeys: 109 configs
+FreakConfig: 90 configs
+V2ray_Alpha: 88 configs
 meli_proxyy: 77 configs
+V2RAYROZ: 73 configs
 v2rayng_1378: 64 configs
+v2rayngvpn: 63 configs
 v2Source: 56 configs
 An0nymousTeam: 50 configs
-V2RAYROZ: 49 configs
 OutlineReleasedKey: 47 configs
 yaney_01: 41 configs
 fastfreeconfig: 41 configs
@@ -29,8 +29,8 @@ dailyv2ray: 40 configs
 vpnaloo: 36 configs
 v2ngfast: 34 configs
 configfa: 33 configs
+tehranargo: 31 configs
 v2raying: 29 configs
-tehranargo: 27 configs
 configV2rayForFree: 22 configs
 v2raymelliii: 21 configs
 FreeV2rays: 20 configs
@@ -42,16 +42,16 @@ v2rayvpnchannel: 18 configs
 freedom_config: 18 configs
 freedomofinfor: 17 configs
 ISVvpn: 15 configs
+proxy_kafee: 15 configs
+PrivateVPNs: 14 configs
 v2ray_for_free: 14 configs
-PrivateVPNs: 12 configs
+sinavm: 14 configs
 vpnfail_vless: 12 configs
-proxy_kafee: 12 configs
+ZibaNabz: 12 configs
 viturey: 11 configs
 vpn_ocean: 10 configs
 DarkVPNpro: 10 configs
-ZibaNabz: 9 configs
 freev2raym: 9 configs
-sinavm: 8 configs
 iraniv2ray: 8 configs
 golestan_vpn: 5 configs
 xroVPN: 5 configs
@@ -60,11 +60,11 @@ proSSH: 4 configs
 v2rayngconfig: 4 configs
 v2rayfree: 4 configs
 bypass_filter: 3 configs
+VmessProtocol: 2 configs
 Awlix_ir: 2 configs
 Ahmedhamoomi_Servers: 2 configs
 GrizzlyVPN: 2 configs
 v2rayngfreee: 2 configs
-VmessProtocol: 1 configs
 vip_vpn_2022: 1 configs
 ev2rayy: 1 configs
 
