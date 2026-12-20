@@ -1,7 +1,7 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-12-20 19:56:54
+Timestamp: 2026-12-21 02:27:12
 Total Channels: 117
-Successful Scrapes: 65
+Successful Scrapes: 63
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
@@ -10,30 +10,29 @@ proxy_mtm: 328 configs
 Farah_VPN: 200 configs
 LonUp_M: 178 configs
 V2rayNG3: 176 configs
-Outline_Vpn: 169 configs
+Outline_Vpn: 149 configs
+oneclickvpnkeys: 110 configs
+V2ray_Alpha: 104 configs
 hopev2ray: 102 configs
-V2ray_Alpha: 100 configs
-oneclickvpnkeys: 100 configs
-orange_vpns: 99 configs
-FreakConfig: 94 configs
+orange_vpns: 98 configs
+FreakConfig: 96 configs
 meli_proxyy: 91 configs
 v2ray_configs_pool: 88 configs
 VmessProtocol: 85 configs
-v2rayngvpn: 81 configs
-V2RAYROZ: 66 configs
+v2rayngvpn: 75 configs
 v2rayng_1378: 59 configs
 v2Source: 56 configs
 An0nymousTeam: 55 configs
-OutlineReleasedKey: 50 configs
+OutlineReleasedKey: 53 configs
+V2RAYROZ: 50 configs
 yaney_01: 41 configs
 fastfreeconfig: 41 configs
 dailyv2ray: 40 configs
+tehranargo: 38 configs
 vpnaloo: 36 configs
 v2raying: 35 configs
 configfa: 33 configs
-tehranargo: 33 configs
 v2ngfast: 32 configs
-v2raymelliii: 30 configs
 configV2rayForFree: 22 configs
 FreeV2rays: 20 configs
 V2rayNG_Outlinee: 20 configs
@@ -44,31 +43,30 @@ ZibaNabz: 18 configs
 v2rayvpnchannel: 18 configs
 freedom_config: 18 configs
 freedomofinfor: 17 configs
-PrivateVPNs: 16 configs
+v2raymelliii: 17 configs
+proxy_kafee: 15 configs
+PrivateVPNs: 14 configs
 v2ray_for_free: 14 configs
 Network_442: 13 configs
 sinavm: 13 configs
-proxy_kafee: 13 configs
 vpnfail_vless: 12 configs
 viturey: 11 configs
-freeland8: 10 configs
 vpn_ocean: 10 configs
 DarkVPNpro: 10 configs
 freev2raym: 9 configs
 iraniv2ray: 8 configs
 ISVvpn: 6 configs
-golestan_vpn: 5 configs
 xroVPN: 5 configs
 redfree8: 4 configs
 proSSH: 4 configs
 v2rayngconfig: 4 configs
 v2rayfree: 4 configs
 bypass_filter: 3 configs
-Awlix_ir: 2 configs
 Ahmedhamoomi_Servers: 2 configs
 GrizzlyVPN: 2 configs
 v2rayngfreee: 2 configs
 vip_vpn_2022: 1 configs
+Awlix_ir: 1 configs
 ev2rayy: 1 configs
 
 --- Failed Channels ---
