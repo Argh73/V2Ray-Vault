@@ -1,15 +1,15 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-12-20 02:09:14
+Timestamp: 2026-12-20 06:05:51
 Total Channels: 117
 Successful Scrapes: 66
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
 proxy_mtm: 347 configs
+configV2rayNG: 336 configs
 Farah_VPN: 200 configs
-LonUp_M: 180 configs
-configV2rayNG: 179 configs
 V2rayNG3: 176 configs
+LonUp_M: 171 configs
 Outline_Vpn: 169 configs
 FreakConfig: 127 configs
 hopev2ray: 111 configs
