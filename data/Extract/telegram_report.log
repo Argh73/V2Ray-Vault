@@ -1,5 +1,5 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-12-28 02:53:07
+Timestamp: 2026-12-28 07:08:20
 Total Channels: 117
 Successful Scrapes: 63
 Failed Scrapes: 0
@@ -7,13 +7,13 @@ Failed Scrapes: 0
 --- Channels with Found Configs ---
 Farah_VPN: 200 configs
 V2rayNG3: 176 configs
-LonUp_M: 171 configs
+LonUp_M: 170 configs
 configV2rayNG: 162 configs
 Outline_Vpn: 117 configs
 hopev2ray: 101 configs
 VmessProtocol: 95 configs
+orange_vpns: 94 configs
 meli_proxyy: 91 configs
-orange_vpns: 90 configs
 V2ray_Alpha: 89 configs
 v2ray_configs_pool: 88 configs
 v2rayngvpn: 85 configs
@@ -31,9 +31,9 @@ tehranargo: 41 configs
 ShadowsocksM: 40 configs
 dailyv2ray: 40 configs
 vpnaloo: 36 configs
-proxy_kafee: 36 configs
 configfa: 33 configs
 v2ngfast: 29 configs
+proxy_kafee: 23 configs
 configV2rayForFree: 22 configs
 FreeV2rays: 20 configs
 V2rayNG_Outlinee: 20 configs
