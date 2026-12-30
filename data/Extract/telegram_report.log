@@ -1,32 +1,32 @@
 --- Telegram Scrape Report ---
-Timestamp: 2026-12-30 04:30:58
+Timestamp: 2026-12-30 14:55:00
 Total Channels: 117
-Successful Scrapes: 61
+Successful Scrapes: 62
 Failed Scrapes: 0
 
 --- Channels with Found Configs ---
-configV2rayNG: 251 configs
 Farah_VPN: 200 configs
+LonUp_M: 178 configs
 V2rayNG3: 176 configs
-LonUp_M: 171 configs
+configV2rayNG: 165 configs
 Outline_Vpn: 137 configs
-oneclickvpnkeys: 124 configs
-orange_vpns: 111 configs
-V2ray_Alpha: 104 configs
+orange_vpns: 112 configs
+meli_proxyy: 108 configs
+V2ray_Alpha: 105 configs
 hopev2ray: 101 configs
+oneclickvpnkeys: 99 configs
 VmessProtocol: 95 configs
-meli_proxyy: 91 configs
 v2ray_configs_pool: 88 configs
+FreakConfig: 75 configs
+V2RAYROZ: 70 configs
 v2raying: 63 configs
 v2rayng_1378: 62 configs
+v2rayngvpn: 61 configs
 An0nymousTeam: 59 configs
-FreakConfig: 58 configs
-v2rayngvpn: 57 configs
-V2RAYROZ: 56 configs
 v2Source: 56 configs
 OutlineReleasedKey: 55 configs
+proxy_mtm: 55 configs
 tehranargo: 50 configs
-proxy_mtm: 43 configs
 yaney_01: 41 configs
 fastfreeconfig: 41 configs
 ShadowsocksM: 40 configs
@@ -42,7 +42,7 @@ free4allVPN: 19 configs
 vpnstorefast: 18 configs
 freedom_config: 18 configs
 freedomofinfor: 17 configs
-PrivateVPNs: 16 configs
+PrivateVPNs: 14 configs
 v2ray_for_free: 14 configs
 ZibaNabz: 13 configs
 v2rayvpnchannel: 13 configs
@@ -50,6 +50,7 @@ vpnfail_vless: 12 configs
 viturey: 11 configs
 vpn_ocean: 10 configs
 v2raymelliii: 10 configs
+proxy_kafee: 9 configs
 freev2raym: 9 configs
 iraniv2ray: 8 configs
 sinavm: 7 configs
@@ -58,8 +59,8 @@ redfree8: 4 configs
 proSSH: 4 configs
 v2rayngconfig: 4 configs
 v2rayfree: 4 configs
-Network_442: 3 configs
 bypass_filter: 3 configs
+Network_442: 2 configs
 Ahmedhamoomi_Servers: 2 configs
 GrizzlyVPN: 2 configs
 v2rayngfreee: 2 configs

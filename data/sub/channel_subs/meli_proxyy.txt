@@ -1,6 +1,6 @@
-trojan://me1uy4dv-ds9w-nbgu-artj-jbc7j9wkwxbh@127.0.0.1:1080?security=tls&type=tcp#🕒 LAST UPDATE: 2026/12/30 | 04:31
-trojan://hz35fxsr-zkxb-jic8-olcu-rg752e2kg7w2@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
-trojan://ez00v1px-vu6v-p3g7-f75a-t6sleix9bdnr@127.0.0.1:4080?security=tls&type=tcp#「 GitHub Argh94 ☕ 」
+trojan://yd3tu842-5gnk-jpk7-t52u-fhmc6ldm40ix@127.0.0.1:1080?security=tls&type=tcp#🕒 LAST UPDATE: 2026/12/30 | 14:55
+trojan://x3w5njlt-1cmz-nnf0-barb-hoo7pe8bzq29@127.0.0.1:2080?security=tls&type=tcp#This is a free trial project.
+trojan://290fkf6s-i91o-0mww-mmmm-xm0nucnrrb7q@127.0.0.1:4080?security=tls&type=tcp#「 GitHub Argh94 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#82.38.31.208:8080
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#172.111.38.72:19999
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#51.38.127.93:8080
@@ -20,6 +20,7 @@ vmess://eyJ2IjoiMiIsInBzIjoiQG1lbGlwcm94eXkiLCJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsInBv
 vmess://eyJ2IjoiMiIsInBzIjoiQE5leEdvemFyIHwgMSIsImFkZCI6IjE3Mi42Ny4xNTMuMTI3IiwicG9ydCI6NDQzLCJpZCI6IjgwYmUyZGViLTNiMjctNDc3NS05YmQxLTdmMmEyYjljMjYxYiIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Ii0tLSIsImhvc3QiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJwYXRoIjoiL3RydXRoIiwidGxzIjoidGxzIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIn0
 vmess://eyJ2IjoiMiIsInBzIjoiQE5leEdvemFyIHwgOSIsImFkZCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsInBvcnQiOjQ0MywiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiItLS0iLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwicGF0aCI6Ii90cnV0aCIsInRscyI6InRscyIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSJ9
 vmess://eyJ2IjoiMiIsInBzIjoiQE5leEdvemFyIHwgMTMiLCJhZGQiOiIxMDMuMTQuMjcuMjA3IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0
+vmess://eyJ2IjoiMiIsInBzIjoiQG1lbGlwcm94eXkiLCJhZGQiOiI2Ny4yMjAuOTUuMyIsInBvcnQiOjE4MDAwLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImFpZCI6MCwic2N5Ijoibm9uZSIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIn0
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?type=tcp&security=none#150.95.109.109:2086
 vless://1697852e-cd5c-472d-b377-0def0f301d98@88.151.197.87:2025?type=ws&security=none&path=/#88.151.197.87:2025
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@chatgpt.com:8443?type=xhttp&security=tls&sni=sinavm2.soft10.ir&fp=edge#chatgpt.com:8443
@@ -47,6 +48,16 @@ vless://de5cba37-6808-4f66-ae1f-184d51af0ed6@static.134.247.222.5.clients.your-s
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?type=ws&security=tls&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357?ed#Telegram---&sni=d.nehtar.ru&fp=firefox#95.129.236.149:443
 vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?type=grpc&security=tls&sni=it.amplik.net&fp=firefox#87.242.127.127:15297
 vless://77b55289-6a3d-4b6a-8f67-ed831df0fad3@static.114.178.233.167.clients.your-server.de:443?type=xhttp&security=tls&path=/gxheb7e4d&sni=static.114.178.233.167.clients.your-server.de&fp=chrome#static.114.178.233.167.clients.your-server.de:443
+vless://109bf263-84ae-4383-a535-9aa3afc41fea@185.229.221.61:443?type=tcp&security=tls&sni=app.mediarice.com&fp=firefox&flow=xtls-rprx-vision#185.229.221.61:443
+vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?type=ws&security=none&path=/?ed#202.85.53.7:48826
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?type=ws&security=none&path=/yay#aisplay.ais.co.th:80
+vless://81c00a21-0f6f-4de0-949c-2a119f7f1635@13.33.53.42:443?type=ws&security=tls&path=/&sni=wet.edgesim.site&fp=chrome#13.33.53.42:443
+vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@banana.waldron.ir:8080?type=httpupgrade&security=none&path=/#banana.waldron.ir:8080
+vless://1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443?type=ws&security=tls&path=/Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw&sni=aws94-bffb.ir-learn.com&fp=chrome#51.24.252.205:443
+vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@cnm.gafegep.ir:2083?type=xhttp&security=tls&path=/&sni=cdn.altheora.ir&fp=chrome#cnm.gafegep.ir:2083
+vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?type=ws&security=tls&path=/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&sni=aws95-03d6.ir-learn.com&fp=chrome#63.33.112.153:443
+vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@cnm.gafegep.ir:2083?type=xhttp&security=tls&path=/&sni=cdn.altheora.ir&fp=chrome#cnm.gafegep.ir:2083
+vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@upset.nexulio.ir:443?type=xhttp&security=tls&path=/&sni=Bb1HPDfRA39g65kAo.zelmiko.ir&fp=chrome#upset.nexulio.ir:443
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?type=tcp&security=reality&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#149.88.106.72:52014
 vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?type=xhttp&security=reality&sni=pimg.mycdn.me&fp=random&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E#2.27.27.33:443
 vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?type=tcp&security=reality&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#9.247.23.209:443
@@ -92,5 +103,11 @@ vless://7eade002-2405-43cd-8702-7c17e78ecbf7@45.198.0.244:443?type=grpc&security
 vless://a3d18bab-1760-4002-8d81-41cb3b9fa77a@199.195.254.136:27393?type=tcp&security=reality&sni=www.apple.com&fp=chrome&pbk=QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w&sid=a827c5c49e9bcf48#199.195.254.136:27393
 vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba#ogbudcl.physics.rest:443
 vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@3mcfn.67resserv67.info:443?type=tcp&security=reality&sni=3mcfn.67resserv67.info&fp=firefox&flow=xtls-rprx-vision&pbk=cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg&sid=29455a3a790acbd0#3mcfn.67resserv67.info:443
-trojan://5hr0xw4x-2y4p-s6y7-u404-946m4r4zkn60@127.0.0.1:8080?security=tls&type=tcp#For enhanced GitHub access, visit Argh94 now!
-trojan://08j5yr8d-za1h-w7ru-f2vx-z1qagu7dzjae@127.0.0.1:8081?security=tls&type=tcp#</> Collector v5.0
+vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?type=tcp&security=reality&sni=fi-outgress.cdn.msemse.ru&fp=firefox&flow=xtls-rprx-vision&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&sid=56cf3d9448b626bf#fi-outgress.cdn.msemse.ru:443
+vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@alkai.avazphone.ir:443?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=GXnnVrbNA8kaRE-fced8X_JQaJEKHlacdZDYiwWJPnI&sid=61f0dcdd729c9b38#alkai.avazphone.ir:443
+vless://67289a8d-0af5-40cb-84ba-8574bf65650e@104.224.47.223:443?type=tcp&security=reality&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#104.224.47.223:443
+vless://2541d3b5-33b7-42db-ab2d-187878a6bb6b@xray2-direct-mci1-fs-ce.freesocks.work:443?type=tcp&security=reality&sni=dl.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#xray2-direct-mci1-fs-ce.freesocks.work:443
+vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:13496?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU&sid=6649ac88#48.102.40.143:13496
+vless://cc7d7117-bfcc-447a-a985-90549ba4ddb6@206.1.96.242:4545?type=xhttp&security=reality&path=/&sni=www.aparat.com&fp=chrome&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&sid=1d1307693a8f18f9#206.1.96.242:4545
+trojan://gtidlaq4-99xo-zv07-k276-0z7dqd8dkjaq@127.0.0.1:8080?security=tls&type=tcp#For enhanced GitHub access, visit Argh94 now!
+trojan://agv2up3l-50b8-8gmm-se6m-hoic63z7rmcg@127.0.0.1:8081?security=tls&type=tcp#</> Collector v5.0
